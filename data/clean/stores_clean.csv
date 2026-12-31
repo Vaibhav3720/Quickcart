@@ -1,0 +1,13 @@
+store_id,store_name,city,zone_type,active_riders,sla_target_min,monthly_rent_inr
+ST-01,SG Highway Hub,Ahmedabad,IT Park,18,10,145000
+ST-02,Prahlad Nagar Hub,Ahmedabad,Residential,16,10,130000
+ST-03,Navrangpura Hub,Ahmedabad,Mixed,15,10,120000
+ST-04,Indiranagar Hub,Bengaluru,Mixed,11,10,220000
+ST-05,Koramangala Hub,Bengaluru,Residential,20,10,210000
+ST-06,Whitefield Hub,Bengaluru,IT Park,17,10,185000
+ST-07,Bandra West Hub,Mumbai,Residential,10,10,290000
+ST-08,Andheri East Hub,Mumbai,IT Park,19,10,240000
+ST-09,Powai Hub,Mumbai,Mixed,17,10,230000
+ST-10,Koregaon Park Hub,Pune,Residential,16,10,155000
+ST-11,Hinjewadi Hub,Pune,IT Park,11,10,150000
+ST-12,Baner Hub,Pune,Mixed,16,10,140000

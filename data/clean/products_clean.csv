@@ -1,0 +1,49 @@
+product_id,product_name,category,mrp_inr,unit_cost_inr,weight_grams,is_perishable
+PR-001,Fresh Tomatoes 1kg,Fruits & Veg,120,100.04,250,Yes
+PR-002,Red Onions 1kg,Fruits & Veg,110,93.98,750,Yes
+PR-003,Alphonso Bananas 6pc,Fruits & Veg,140,114.01,500,Yes
+PR-004,Baby Potatoes 1kg,Fruits & Veg,55,45.81,750,Yes
+PR-005,Green Coriander 100g,Fruits & Veg,80,64.35,750,Yes
+PR-006,Shimla Apples 4pc,Fruits & Veg,125,104.17,400,Yes
+PR-007,English Cucumber 500g,Fruits & Veg,65,53.74,750,Yes
+PR-008,Desi Lemons 250g,Fruits & Veg,125,102.76,100,Yes
+PR-009,Fresh Spinach 250g,Fruits & Veg,115,96.45,100,Yes
+PR-010,Pomegranate 2pc,Fruits & Veg,130,105.73,1000,Yes
+PR-011,Full Cream Milk 1L,Dairy & Bread,65,55.08,340,Yes
+PR-012,Toned Milk 1L,Dairy & Bread,55,45.77,100,Yes
+PR-013,Brown Bread 400g,Dairy & Bread,145,117.78,250,Yes
+PR-014,Fresh Paneer 200g,Dairy & Bread,90,76.24,200,Yes
+PR-015,Greek Yogurt 400g,Dairy & Bread,60,52.25,500,Yes
+PR-016,Salted Butter 100g,Dairy & Bread,70,58.32,340,Yes
+PR-017,Thick Curd 500g,Dairy & Bread,100,82.17,400,Yes
+PR-018,Whole Wheat Pav 6pc,Dairy & Bread,80,65.74,500,Yes
+PR-019,Cheese Slices 200g,Dairy & Bread,150,127.93,1000,Yes
+PR-020,Buttermilk Pack 500ml,Dairy & Bread,135,117.48,200,Yes
+PR-021,Masala Potato Chips 90g,Snacks & Drinks,75,56.21,750,No
+PR-022,Cold Brew Coffee 250ml,Snacks & Drinks,160,110.97,750,No
+PR-023,Roasted Makhana 60g,Snacks & Drinks,180,128.39,340,No
+PR-024,Salted Peanuts 200g,Snacks & Drinks,65,48.15,400,No
+PR-025,Orange Juice 1L,Snacks & Drinks,160,113.97,750,No
+PR-026,Sparkling Water 600ml,Snacks & Drinks,180,125.86,400,No
+PR-027,Dark Chocolate 75g,Snacks & Drinks,140,98.74,750,No
+PR-028,Peri Peri Nachos 150g,Snacks & Drinks,45,32.18,200,No
+PR-029,Green Tea 25 Bags,Snacks & Drinks,80,57.39,1000,No
+PR-030,Multigrain Biscuits 200g,Snacks & Drinks,80,59.63,750,No
+PR-031,Masala Instant Noodles 4pk,Instant Food,115,85.04,250,No
+PR-032,Ready Poha Mix 200g,Instant Food,170,119.87,400,No
+PR-033,Oats Classic 500g,Instant Food,195,142.65,250,No
+PR-034,Tomato Soup 3pk,Instant Food,95,72.05,750,No
+PR-035,Pasta Penne 500g,Instant Food,80,56.75,500,No
+PR-036,Peanut Butter 340g,Instant Food,90,65.24,340,No
+PR-037,Dishwash Gel 500ml,Household,155,93.67,340,No
+PR-038,Liquid Detergent 1L,Household,215,136.71,340,No
+PR-039,Surface Cleaner 1L,Household,285,179.85,1000,No
+PR-040,Kitchen Towels 2pk,Household,145,84.54,100,No
+PR-041,Garbage Bags 30pc,Household,365,220.47,340,No
+PR-042,Mosquito Refill 2pk,Household,380,227.13,200,No
+PR-043,Gentle Face Wash 100ml,Personal Care,335,195.66,500,No
+PR-044,Aloe Hair Shampoo 340ml,Personal Care,150,82.17,200,No
+PR-045,SPF 50 Sunscreen 50g,Personal Care,255,153.97,500,No
+PR-046,Herbal Toothpaste 200g,Personal Care,295,178.73,200,No
+PR-047,Body Lotion 250ml,Personal Care,375,209.74,340,No
+PR-048,Hand Wash Refill 750ml,Personal Care,250,142.45,500,No
